@@ -26,7 +26,7 @@ namespace SysBot.Base
         public abstract string GetSummary();
 
         public abstract Task HardStop();
-
+        public abstract void Resume();
         public abstract Task InitialStartup(CancellationToken token);
 
         public void Log(string message)

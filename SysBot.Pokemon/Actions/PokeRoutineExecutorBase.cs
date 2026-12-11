@@ -44,7 +44,7 @@ public abstract class PokeRoutineExecutorBase(IConsoleBotManaged<IConsoleConnect
         SetStick(stick, x, y, Util.Rand.Next(delayMin, delayMax), token);
 
     public override void SoftStop() => Config.Pause();
-
+    public override void Resume() => Config.Resume();
     protected void InitSaveData(SaveFile sav)
     {
         GameLang = (LanguageID)sav.Language;
